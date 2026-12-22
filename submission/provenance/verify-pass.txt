@@ -1,0 +1,7 @@
+Verification succeeded (exit code 0)
+  artifact digest : sha256:003c33757fe280128dabcaf54c1b51b7af2efea1e6821a92d731ee282733af81
+  predicate       : https://slsa.dev/provenance/v1
+  signed by       : https://github.com/Brago475/cps5981-lab12/.github/workflows/release.yml@refs/heads/main
+  source          : https://github.com/Brago475/cps5981-lab12 @ 50fadb188eaa807f67330849844999c8c599c2d8
+  build run       : https://github.com/Brago475/cps5981-lab12/actions/runs/50954900447/attempts/1
+  issuer          : https://token.actions.githubusercontent.com
